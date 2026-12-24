@@ -75,7 +75,7 @@
 }:
 
 let
-  version = "26.11.1.1112-1";
+  version = "26.12.1.2530-1";
   opusWithCustomModes = libopus.override { withCustomModes = true; };
 
   deps = [
@@ -149,7 +149,7 @@ stdenvNoCC.mkDerivation {
 
   src = fetchurl {
     url = "http://repo.yandex.ru/yandex-browser/deb/pool/main/y/yandex-browser-stable/yandex-browser-stable_${version}_amd64.deb";
-    hash = "sha256-7lbuNDxJqzNxl94jQ/99YBIZ15u96TDPjbXYkHEE7GI=";
+    hash = "sha256-Ik8K9CC6YTNInB9LRwjPykhAQJ5ffNeqQgGAArarxg4=";
   };
 
   nativeBuildInputs = [ makeWrapper patchelf binutils ];
